@@ -1,0 +1,21 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Secrets (this site needs none; never commit any)
+.env
+.env.*
+
+# Local tooling and test output (tooling lives outside the repo)
+node_modules/
+.lighthouseci/
+playwright-report/
+test-results/
+*.log
+
+# Claude Code local settings
+.claude/settings.local.json

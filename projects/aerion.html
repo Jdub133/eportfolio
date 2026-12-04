@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AERION — Private Aviation · Case study · Jackson Wood</title>
+  <meta name="description" content="Case study: AERION, a six-page private aviation brand website for a fictional jet charter company, built in plain HTML and CSS with accessible tables and a self-hosted video.">
+  <meta name="author" content="Jackson Wood">
+  <meta name="theme-color" content="#F8F7F4">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AERION — Private Aviation · Case study · Jackson Wood">
+  <meta property="og:description" content="Case study: AERION, a six-page private aviation brand website for a fictional jet charter company, built in plain HTML and CSS with accessible tables and a self-hosted video.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <link rel="preload" href="../assets/fonts/instrument-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="wordmark" href="../index.html">
+        <span class="wordmark__mark"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M22 15v23.5c0 6.4-3.3 9.5-9.5 9.5" fill="none" stroke="currentColor" stroke-width="5"/><path d="M27 15l6 33 5.5-24 5.5 24 6-33" fill="none" stroke="currentColor" stroke-width="4.5"/></svg></span>
+        <span>Jackson Wood</span>
+        <span class="wordmark__meta">MIS · Georgia College</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle__label">Menu</span><span class="nav-toggle__bars" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="../index.html"><span class="idx">01</span>Home</a></li>
+          <li><a href="../about.html"><span class="idx">02</span>About</a></li>
+          <li><a href="../projects.html" aria-current="page"><span class="idx">03</span>Projects</a></li>
+          <li><a href="../resume.html"><span class="idx">04</span>Resume</a></li>
+          <li><a href="../contact.html"><span class="idx">05</span>Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+<div class="wrap cs-back"><a class="link-arrow" href="../projects.html"><span class="arrow" aria-hidden="true">←</span> All projects</a></div>
+
+    <article aria-labelledby="cs-title">
+      <header class="cs-head">
+        <div class="wrap grid">
+          <div class="cs-head__title">
+            <p class="eyebrow"><span class="num">Case study 03</span><span>CBIS 4210 course project</span></p>
+            <h1 id="cs-title">AERION<span class="subtitle">Private Aviation</span></h1>
+          </div>
+          <div class="cs-head__lead">
+            <p class="lead" data-wc>A six-page brand website for a fictional private jet charter company, built entirely in HTML and CSS, with no JavaScript or framework.</p>
+            <div class="actions cs-head__actions">
+              <a class="btn btn--primary" href="https://iscs2.gcsu.edu:7134/">View Live Demo<span class="visually-hidden">: AERION</span> <span class="arrow" aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div class="wrap cs-hero">
+        <figure class="frame frame--wide">
+          <div class="frame__media"><img src="../assets/img/projects/aerion/home-960.webp" srcset="../assets/img/projects/aerion/home-960.webp 960w, ../assets/img/projects/aerion/home-1600.webp 1600w" sizes="(min-width: 1440px) 1300px, 92vw" width="1600" height="1000" alt="AERION home page with a transparent navigation bar, the headline “Time, returned to you”, two buttons, and key figures over a photograph of a Gulfstream G650 in flight" fetchpriority="high"></div>
+          <figcaption><span class="fig">Fig. 01</span><span>The home page: a full-bleed hero, champagne-gold calls to action, and a row of key figures.</span></figcaption>
+        </figure>
+      </div>
+
+      <section class="wrap" aria-labelledby="overview">
+        <h2 class="visually-hidden" id="overview">Overview</h2>
+        <dl class="overview">
+          <div><dt>Role</dt><dd>Individual course project built with AI assistance (Claude Code): content, design, HTML and CSS. 3 of the 4 commits credit Claude as co-author.</dd></div>
+          <div><dt>Course</dt><dd>CBIS 4210, Duplication 2<br>Georgia College &amp; State University</dd></div>
+          <div><dt>Date</dt><dd>November 2026</dd></div>
+          <div><dt>Stakeholders</dt><dd>Course instructor. Fictional users: private charter clients and members.</dd></div>
+          <div class="span-2"><dt>Technologies</dt><dd>HTML5, CSS3 (custom properties, two stylesheets), HTML5 video (MP4 and WebM), Google Fonts, Python static file server on Dokku</dd></div>
+          <div><dt>Live application</dt><dd><a href="https://iscs2.gcsu.edu:7134/">iscs2.gcsu.edu:7134/</a><br><span class="muted">University class server; availability depends on the course server.</span></dd></div>
+          <div><dt>Repository</dt><dd>Private course repository</dd></div>
+        </dl>
+      </section>
+
+      <section class="cs-section" aria-labelledby="s-problem">
+        <div class="wrap grid">
+          <div class="cs-section__label"><p class="eyebrow"><span class="num">01</span></p><h2 id="s-problem">Problem</h2></div>
+          <div class="cs-section__body">
+            <div class="prose" data-wc>
+<p>AERION is a university course project, not a real charter operator. The assignment was to transform my earlier Demo 2 site, a military aviation website, into a premium brand in the spirit of high-end aviation companies.</p>
+              <p>The scenario is a private jet charter company whose clients want to compare aircraft, understand membership options and request a trip. The site states that AERION is fictional. Its prices, phone number and email address are invented, and use reserved test ranges so they can never reach a real person.</p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="cs-section" aria-labelledby="s-approach">
+        <div class="wrap grid">
+          <div class="cs-section__label"><p class="eyebrow"><span class="num">02</span></p><h2 id="s-approach">Approach</h2></div>
+          <div class="cs-section__body">
+            <div class="prose" data-wc>
+<p>I replaced the Demo 2 pages with a design system defined as CSS custom properties: obsidian black, ivory and champagne gold, with Cormorant Garamond headings and Manrope body text. Every page shares one header, footer and stylesheet. Only the VIP page loads a second stylesheet, <code>vip.css</code>, with its own display typeface.</p>
+              <p>Because the site is static, everything is HTML and CSS. The membership FAQ uses native <code>&lt;details&gt;</code> elements instead of a script, and the quote form submits to a confirmation page, so no data is stored or sent. The fleet comparison and the photo-credits table each have a caption, column headers and row headers, and both become stacked cards on phones.</p>
+              <p>Aircraft specifications are based on published manufacturer figures, and every photograph is credited from Wikimedia Commons. After grading feedback, I revised the site. I added a sixth page (VIP Experience) and a self-hosted video in MP4 and WebM with a poster image, completed the table captions, and removed every inline style.</p>
+            </div>
+          </div>
+          <div class="cs-section__wide">
+<table class="compare">
+            <caption>Before and after</caption>
+            <thead><tr><th scope="col">Aspect</th><th scope="col">Before: Demo 2</th><th scope="col">After: AERION</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Subject</th><td data-label="Before: Demo 2">A military aviation site: bombers, fighter jets, helicopters and technology</td><td data-label="After: AERION">A fictional private jet charter brand</td></tr>
+              <tr><th scope="row">Pages</th><td data-label="Before: Demo 2">Five pages: Home, Bombers, Fighter Jets, Helicopters, Technology</td><td data-label="After: AERION">Six content pages plus a form confirmation page</td></tr>
+              <tr><th scope="row">Imagery</th><td data-label="Before: Demo 2">Military aircraft photographs</td><td data-label="After: AERION">Business-jet and cabin photographs, each credited in an accessible table</td></tr>
+              <tr><th scope="row">Styling</th><td data-label="Before: Demo 2">The Demo 2 stylesheet</td><td data-label="After: AERION">A rewritten, token-based stylesheet plus a page-specific <code>vip.css</code></td></tr>
+            </tbody>
+          </table>
+          <div class="gallery" style="margin-top: var(--s-8)">
+            <figure class="frame">
+          <div class="frame__media"><img src="../assets/img/projects/aerion/fleet-preview-960.webp" srcset="../assets/img/projects/aerion/fleet-preview-960.webp 960w, ../assets/img/projects/aerion/fleet-preview-1600.webp 1600w" sizes="(min-width: 860px) 46vw, 92vw" width="1600" height="1000" alt="AERION home page section titled “The right aircraft for every journey” with cards for the Embraer Phenom 300E, Dassault Falcon 8X and Gulfstream G650ER showing guests, range and cruise speed" loading="lazy" decoding="async"></div>
+          <figcaption><span class="fig">Fig. 02</span><span>The fleet preview on the home page: one card per aircraft class, with guests, range and cruise speed.</span></figcaption>
+        </figure>
+            <figure class="frame">
+          <div class="frame__media"><img src="../assets/img/projects/aerion/compare-960.webp" srcset="../assets/img/projects/aerion/compare-960.webp 960w, ../assets/img/projects/aerion/compare-1600.webp 1600w" sizes="(min-width: 860px) 46vw, 92vw" width="1600" height="1000" alt="AERION “Compare the fleet” table listing four aircraft with class, guests, range, an example nonstop route and hourly rate" loading="lazy" decoding="async"></div>
+          <figcaption><span class="fig">Fig. 03</span><span>The fleet comparison table, built with a caption and scoped column and row headers.</span></figcaption>
+        </figure>
+          </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cs-section" aria-labelledby="s-result">
+        <div class="wrap grid">
+          <div class="cs-section__label"><p class="eyebrow"><span class="num">03</span></p><h2 id="s-result">Result</h2></div>
+          <div class="cs-section__body">
+            <div class="prose" data-wc>
+<p>AERION has six content pages and a form confirmation page. It presents four aircraft (Phenom 300E, Falcon 8X, Gulfstream G650ER and Global 7500), three Jet Card tiers and a sample New York to Monaco itinerary, and contains no JavaScript.</p>
+              <p>The site is live on the university class server. The screenshots here were rendered from the original source using the same static server the deployment runs; the live HTML and CSS files were checked and are byte-identical to that source. The repository records no formal test results. Its README notes that the layout was checked at 390&nbsp;px.</p>
+            </div>
+          </div>
+          <div class="cs-section__wide">
+<dl class="numbers">
+            <div><dt>Content pages sharing one header, footer and stylesheet</dt><dd>6</dd></div>
+            <div><dt>Aircraft, with manufacturer-based specifications</dt><dd>4</dd></div>
+            <div><dt>Accessible tables with captions and scoped headers</dt><dd>2</dd></div>
+            <div><dt>Script tags; FAQ and form work without JavaScript</dt><dd>0</dd></div>
+          </dl>
+          <p class="numbers-note">Source: the project README, its HTML and CSS source, and the repository’s commit history.</p>
+          <div class="gallery" style="margin-top: var(--s-8)">
+            <figure class="frame frame--wide">
+          <div class="frame__media"><img src="../assets/img/projects/aerion/jet-card-960.webp" srcset="../assets/img/projects/aerion/jet-card-960.webp 960w, ../assets/img/projects/aerion/jet-card-1600.webp 1600w" sizes="92vw" width="1600" height="1000" alt="AERION Jet Card section headed “Guaranteed hours, fixed rates” with three membership tiers: Select, Signature (marked most requested) and Sovereign" loading="lazy" decoding="async"></div>
+          <figcaption><span class="fig">Fig. 04</span><span>Membership: three Jet Card tiers, each tied to an aircraft class.</span></figcaption>
+        </figure>
+            <figure class="frame frame--beside-phone">
+          <div class="frame__media"><img src="../assets/img/projects/aerion/vip-film-960.webp" srcset="../assets/img/projects/aerion/vip-film-960.webp 960w, ../assets/img/projects/aerion/vip-film-1600.webp 1600w" sizes="(min-width: 860px) 70vw, 92vw" width="1600" height="1000" alt="AERION VIP Experience section headed “Watch a Gulfstream get ready to fly” above an embedded video showing a business jet taking off" loading="lazy" decoding="async"></div>
+          <figcaption><span class="fig">Fig. 05</span><span>The VIP Experience page’s self-hosted video. The footage shows NASA’s research jet, and the page says it is not an AERION aircraft.</span></figcaption>
+        </figure>
+            <figure class="frame frame--phone">
+          <div class="frame__media"><img src="../assets/img/projects/aerion/home-mobile-560.webp" width="560" height="1212" alt="The AERION home page on a phone, with the navigation wrapped under the wordmark and full-width buttons" loading="lazy" decoding="async"></div>
+          <figcaption><span class="fig">Fig. 06</span><span>The home page at 390 px wide.</span></figcaption>
+        </figure>
+          </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cs-section" aria-labelledby="s-reflection">
+        <div class="wrap grid">
+          <div class="cs-section__label"><p class="eyebrow"><span class="num">04</span></p><h2 id="s-reflection">Reflection</h2></div>
+          <div class="cs-section__body reflection">
+            <div class="prose" data-wc>
+<p>AERION is the project closest to my interest in aviation. It was revised after grading feedback, which added the VIP Experience page, the self-hosted video, full table captions and a second stylesheet. One known issue remains: on phones, the comparison table’s caption is squeezed into a narrow column. Saving quote requests to a database would be the next functional step.</p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <div class="wrap">
+        <p class="credits">Screenshots rendered on December 4, 2026 from the project’s original source, served with the same static file server its deployment uses; the live site’s HTML and CSS were verified byte-identical to that source. Photographs visible in them, via Wikimedia Commons: Gulfstream G650 in flight by Alan Wilson (<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>); Embraer Phenom 300 and Dassault Falcon 8X by Acroterion, Gulfstream G650 by TeWeBs, and Gulfstream G650ER cabin by Matti Blume (all <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>). Video: NASA Armstrong Flight Research Center, public domain. AERION is a fictional company; its prices and contact details are invented.</p>
+      </div>
+    </article>
+
+    <nav class="wrap next-project" aria-label="Next case study">
+      <a href="nightshift.html"><span class="label">Next case study</span><span class="title">NIGHTSHIFT</span><span class="arrow" aria-hidden="true">→</span></a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer">
+      <div class="footer__id">
+        <p class="footer__name">Jackson Wood</p>
+        <p class="footer__meta">B.B.A. in Management Information Systems · Georgia College &amp; State University · <span data-site="graduation">Expected May 2027</span></p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer">
+        <ul role="list">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../projects.html">Projects</a></li>
+          <li><a href="../resume.html">Resume</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="footer__base">
+        <span>© <span data-year>2026</span> Jackson Wood</span>
+        <ul class="footer__social" role="list">
+          <li><a href="https://www.linkedin.com/in/jackson-wood-7aa57a309/" data-site="linkedin">LinkedIn</a></li>
+          <li><a href="https://github.com/Jdub133" data-site="github">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

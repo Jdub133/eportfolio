@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NIGHTSHIFT — Underground Racing League · Case study · Jackson Wood</title>
+  <meta name="description" content="Case study: NIGHTSHIFT, a Flask and MySQL league management application with three related tables, cascading deletes and database-enforced business rules.">
+  <meta name="author" content="Jackson Wood">
+  <meta name="theme-color" content="#F8F7F4">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="NIGHTSHIFT — Underground Racing League · Case study · Jackson Wood">
+  <meta property="og:description" content="Case study: NIGHTSHIFT, a Flask and MySQL league management application with three related tables, cascading deletes and database-enforced business rules.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <link rel="preload" href="../assets/fonts/instrument-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="wordmark" href="../index.html">
+        <span class="wordmark__mark"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M22 15v23.5c0 6.4-3.3 9.5-9.5 9.5" fill="none" stroke="currentColor" stroke-width="5"/><path d="M27 15l6 33 5.5-24 5.5 24 6-33" fill="none" stroke="currentColor" stroke-width="4.5"/></svg></span>
+        <span>Jackson Wood</span>
+        <span class="wordmark__meta">MIS · Georgia College</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle__label">Menu</span><span class="nav-toggle__bars" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="../index.html"><span class="idx">01</span>Home</a></li>
+          <li><a href="../about.html"><span class="idx">02</span>About</a></li>
+          <li><a href="../projects.html" aria-current="page"><span class="idx">03</span>Projects</a></li>
+          <li><a href="../resume.html"><span class="idx">04</span>Resume</a></li>
+          <li><a href="../contact.html"><span class="idx">05</span>Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+<div class="wrap cs-back"><a class="link-arrow" href="../projects.html"><span class="arrow" aria-hidden="true">←</span> All projects</a></div>
+
+    <article aria-labelledby="cs-title">
+      <header class="cs-head">
+        <div class="wrap grid">
+          <div class="cs-head__title">
+            <p class="eyebrow"><span class="num">Case study 01 · Featured</span><span>CBIS 4210 course project</span></p>
+            <h1 id="cs-title">NIGHTSHIFT<span class="subtitle">Underground Racing League</span></h1>
+          </div>
+          <div class="cs-head__lead">
+            <p class="lead" data-wc>A league management application that keeps teams, cars and race results in one relational database, so every result leads back to the right car and team.</p>
+            <div class="actions cs-head__actions">
+              <a class="btn btn--primary" href="https://iscs2.gcsu.edu:7132/">View Live Demo<span class="visually-hidden">: NIGHTSHIFT</span> <span class="arrow" aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div class="wrap cs-hero">
+        <figure class="frame frame--wide">
+          <div class="frame__media"><img src="../assets/img/projects/nightshift/home-960.webp" srcset="../assets/img/projects/nightshift/home-960.webp 960w, ../assets/img/projects/nightshift/home-1600.webp 1600w" sizes="(min-width: 1440px) 1300px, 92vw" width="1600" height="1000" alt="NIGHTSHIFT home page with a dark sidebar, the headline “Every run leaves a record” and a photograph of a blue Nissan Skyline at night in Tokyo" fetchpriority="high"></div>
+          <figcaption><span class="fig">Fig. 01</span><span>Home page of the live application. The dark neon interface and league identity are original; the photograph is licensed (credits below).</span></figcaption>
+        </figure>
+      </div>
+
+      <section class="wrap" aria-labelledby="overview">
+        <h2 class="visually-hidden" id="overview">Overview</h2>
+        <dl class="overview">
+          <div><dt>Role</dt><dd>Individual course project built with AI assistance (Claude Code): requirements, database design, Flask back end and interface. All 27 commits are from my GitHub account; 13 credit Claude as co-author.</dd></div>
+          <div><dt>Course</dt><dd>CBIS 4210, Duplication 5<br>Georgia College &amp; State University</dd></div>
+          <div><dt>Date</dt><dd>November 2026</dd></div>
+          <div><dt>Stakeholders</dt><dd>Course instructor. Fictional users: league organizer, team manager, race fan.</dd></div>
+          <div class="span-2"><dt>Technologies</dt><dd>Python 3.12, Flask, MySQL 8, Jinja, Bootstrap 5 with custom CSS, JavaScript, Dokku</dd></div>
+          <div><dt>Live application</dt><dd><a href="https://iscs2.gcsu.edu:7132">iscs2.gcsu.edu:7132</a><br><span class="muted">University class server; availability depends on the course server.</span></dd></div>
+          <div><dt>Repository</dt><dd>Private course repository</dd></div>
+        </dl>
+      </section>
+
+      <section class="cs-section" aria-labelledby="s-problem">
+        <div class="wrap grid">
+          <div class="cs-section__label"><p class="eyebrow"><span class="num">01</span></p><h2 id="s-problem">Problem</h2></div>
+          <div class="cs-section__body">
+            <div class="prose" data-wc>
+<p>NIGHTSHIFT is a university course project, not a commercial product. It models a common small-organization problem: records kept in group chats and spreadsheets. When a league retypes a car’s team next to every result, the copies drift apart and nobody can trust the totals.</p>
+              <p>I built it for a fictional underground racing league set in midnight Tokyo, with three kinds of user in mind: an organizer who enters and corrects records, a team manager who follows their own cars, and a fan who traces a result back to its source. I chose the theme because I’ve always liked cars and racing.</p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="cs-section" aria-labelledby="s-approach">
+        <div class="wrap grid">
+          <div class="cs-section__label"><p class="eyebrow"><span class="num">02</span></p><h2 id="s-approach">Approach</h2></div>
+          <div class="cs-section__body">
+            <div class="prose" data-wc>
+<p>I started from a written PRD, turned its eight features into GitHub issues, and built each one on its own branch. The data model is three tables (teams, cars and race entries), linked by foreign keys with <code>ON DELETE CASCADE</code>: one team has many cars, and one car has many race entries.</p>
+              <p>Rules are enforced in two layers. MySQL refuses blank names, duplicate teams, impossible horsepower and two cars in the same finishing position through CHECK and UNIQUE constraints. Flask handles what a constraint cannot express: no future race dates in Georgia time, and no race recorded at two different tracks. Correcting a track updates the whole race in one transaction, after the user confirms.</p>
+              <p>Counts such as cars per team use <code>LEFT JOIN</code> with <code>COUNT(child.id)</code>, so a team with no cars correctly shows zero. Every form carries a CSRF token, and every query uses parameter placeholders.</p>
+              <p><strong>Documented trade-off:</strong> the PRD records the decision not to add a fourth <em>races</em> table. Race details therefore repeat on each entry, and the application, rather than the database, keeps them consistent.</p>
+            </div>
+          </div>
+          <div class="cs-section__wide">
+<table class="compare">
+            <caption>Before and after</caption>
+            <thead><tr><th scope="col">Aspect</th><th scope="col">Before: spreadsheets and chats</th><th scope="col">After: NIGHTSHIFT</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Where records live</th><td data-label="Before: spreadsheets and chats">Scattered across group chats and spreadsheets</td><td data-label="After: NIGHTSHIFT">One MySQL database with three linked tables</td></tr>
+              <tr><th scope="row">A car’s team</th><td data-label="Before: spreadsheets and chats">Retyped beside every result</td><td data-label="After: NIGHTSHIFT">Stored once; each result links to a car, each car to a team</td></tr>
+              <tr><th scope="row">Bad data</th><td data-label="Before: spreadsheets and chats">Caught only if someone notices</td><td data-label="After: NIGHTSHIFT">Refused by CHECK and UNIQUE constraints plus application checks, with a message</td></tr>
+              <tr><th scope="row">Deleting a team</th><td data-label="Before: spreadsheets and chats">Leaves orphaned results behind</td><td data-label="After: NIGHTSHIFT">Cascades to its cars and results, after a warning that counts them</td></tr>
+            </tbody>
+          </table>
+          <div class="gallery" style="margin-top: var(--s-8)">
+            <figure class="frame">
+          <div class="frame__media"><img src="../assets/img/projects/nightshift/team-960.webp" srcset="../assets/img/projects/nightshift/team-960.webp 960w, ../assets/img/projects/nightshift/team-1600.webp 1600w" sizes="(min-width: 860px) 46vw, 92vw" width="1600" height="1000" alt="NIGHTSHIFT team page for Amber Signal, showing its two cars, a race-entry count, and a bar linking Teams, Cars and Race Entries" loading="lazy" decoding="async"></div>
+          <figcaption><span class="fig">Fig. 02</span><span>A team page lists the cars it owns. The relationship bar (Teams → Cars → Race Entries) makes the data model visible.</span></figcaption>
+        </figure>
+            <figure class="frame">
+          <div class="frame__media"><img src="../assets/img/projects/nightshift/cars-960.webp" srcset="../assets/img/projects/nightshift/cars-960.webp 960w, ../assets/img/projects/nightshift/cars-1600.webp 1600w" sizes="(min-width: 860px) 46vw, 92vw" width="1600" height="1000" alt="NIGHTSHIFT Cars page with cars grouped under their teams, each showing class, horsepower, race-entry count and Edit and Delete buttons" loading="lazy" decoding="async"></div>
+          <figcaption><span class="fig">Fig. 03</span><span>Cars are grouped by team. Every count is a link that opens exactly the records it counts.</span></figcaption>
+        </figure>
+          </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cs-section" aria-labelledby="s-result">
+        <div class="wrap grid">
+          <div class="cs-section__label"><p class="eyebrow"><span class="num">03</span></p><h2 id="s-result">Result</h2></div>
+          <div class="cs-section__body">
+            <div class="prose" data-wc>
+<p>Every planned feature shipped and is live on the university class server: full CRUD for all three tables, team and car pages that list their related records, delete warnings that count what a cascade will remove, and a league dashboard with live totals.</p>
+              <p>Testing is documented in the project’s GitHub issues. On the live server, all 69 bad-data attempts were refused directly by MySQL, and 56 CSRF checks changed nothing. Safari, real phones and screen readers were not tested.</p>
+            </div>
+          </div>
+          <div class="cs-section__wide">
+<dl class="numbers">
+            <div><dt>Related tables, linked by foreign keys</dt><dd>3</dd></div>
+            <div><dt>CHECK constraints, all enforced on the live MySQL 8.0.46 server</dt><dd>10</dd></div>
+            <div><dt>Bad-data attempts refused directly by MySQL (live)</dt><dd>69/69</dd></div>
+            <div><dt>Data pages checked for the relationship bar (live)</dt><dd>22</dd></div>
+          </dl>
+          <p class="numbers-note">Source: test results recorded in the project’s GitHub issues on November 30, 2026. Live tests used temporary records that were removed afterward; the original 6 teams, 12 cars and 16 race entries were unchanged.</p>
+          <div class="gallery" style="margin-top: var(--s-8)">
+            <figure class="frame frame--beside-phone">
+          <div class="frame__media"><img src="../assets/img/projects/nightshift/dashboard-960.webp" srcset="../assets/img/projects/nightshift/dashboard-960.webp 960w, ../assets/img/projects/nightshift/dashboard-1600.webp 1600w" sizes="(min-width: 860px) 70vw, 92vw" width="1600" height="1000" alt="NIGHTSHIFT league dashboard titled “The League Tonight” with totals of 6 teams, 12 cars and 16 race entries, race statistics, and a table of the latest results" loading="lazy" decoding="async"></div>
+          <figcaption><span class="fig">Fig. 04</span><span>The league dashboard. Every number is counted from the database when the page loads.</span></figcaption>
+        </figure>
+            <figure class="frame frame--phone">
+          <div class="frame__media"><img src="../assets/img/projects/nightshift/dashboard-mobile-560.webp" width="560" height="1212" alt="The NIGHTSHIFT dashboard on a phone, with the relationship bar stacked vertically" loading="lazy" decoding="async"></div>
+          <figcaption><span class="fig">Fig. 05</span><span>The same dashboard at 390 px wide.</span></figcaption>
+        </figure>
+          </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cs-section" aria-labelledby="s-reflection">
+        <div class="wrap grid">
+          <div class="cs-section__label"><p class="eyebrow"><span class="num">04</span></p><h2 id="s-reflection">Reflection</h2></div>
+          <div class="cs-section__body reflection">
+            <div class="prose" data-wc>
+<p>The PRD records one deliberate trade-off: there is no separate races table, so the application, not the database, keeps every entry in a race at the same track. Adding that table is the clearest next step. The recorded testing also lists what it did not cover: Safari, real phones and screen readers.</p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <div class="wrap">
+        <p class="credits">Screenshots captured from the live application on December 4, 2026. The photograph in Fig. 01 is “Rearview of a Nissan Skyline in Tokyo” by David Kernan, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons (licence plate blurred). All teams, cars and results are fictional.</p>
+      </div>
+    </article>
+
+    <nav class="wrap next-project" aria-label="Next case study">
+      <a href="aurelia.html"><span class="label">Next case study</span><span class="title">AURELIA</span><span class="arrow" aria-hidden="true">→</span></a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer">
+      <div class="footer__id">
+        <p class="footer__name">Jackson Wood</p>
+        <p class="footer__meta">B.B.A. in Management Information Systems · Georgia College &amp; State University · <span data-site="graduation">Expected May 2027</span></p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer">
+        <ul role="list">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../projects.html">Projects</a></li>
+          <li><a href="../resume.html">Resume</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="footer__base">
+        <span>© <span data-year>2026</span> Jackson Wood</span>
+        <ul class="footer__social" role="list">
+          <li><a href="https://www.linkedin.com/in/jackson-wood-7aa57a309/" data-site="linkedin">LinkedIn</a></li>
+          <li><a href="https://github.com/Jdub133" data-site="github">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

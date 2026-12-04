@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en" data-root="">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects — Jackson Wood</title>
+  <meta name="description" content="Three academic web projects by Jackson Wood: NIGHTSHIFT and AURELIA, built with Python, Flask and MySQL, and AERION, a private aviation website in HTML and CSS.">
+  <meta name="author" content="Jackson Wood">
+  <meta name="theme-color" content="#F8F7F4">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projects — Jackson Wood">
+  <meta property="og:description" content="Three academic web projects by Jackson Wood: NIGHTSHIFT and AURELIA, built with Python, Flask and MySQL, and AERION, a private aviation website in HTML and CSS.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/instrument-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="wordmark" href="index.html">
+        <span class="wordmark__mark"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M22 15v23.5c0 6.4-3.3 9.5-9.5 9.5" fill="none" stroke="currentColor" stroke-width="5"/><path d="M27 15l6 33 5.5-24 5.5 24 6-33" fill="none" stroke="currentColor" stroke-width="4.5"/></svg></span>
+        <span>Jackson Wood</span>
+        <span class="wordmark__meta">MIS · Georgia College</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle__label">Menu</span><span class="nav-toggle__bars" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html"><span class="idx">01</span>Home</a></li>
+          <li><a href="about.html"><span class="idx">02</span>About</a></li>
+          <li><a href="projects.html" aria-current="page"><span class="idx">03</span>Projects</a></li>
+          <li><a href="resume.html"><span class="idx">04</span>Resume</a></li>
+          <li><a href="contact.html"><span class="idx">05</span>Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+<section class="page-head">
+      <div class="wrap grid">
+        <div class="page-head__title">
+          <p class="eyebrow"><span class="num">03</span><span>Projects</span></p>
+          <h1 class="display">Selected work.</h1>
+          <p class="page-head__sub">From concept to implementation.</p>
+        </div>
+        <div class="page-head__aside">
+          <p class="muted">Three CBIS 4210 course projects at Georgia College &amp; State University, each built for a fictional business and deployed to the university’s class server. Screenshots were captured from the live applications, and for AERION from its original source.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="work-heading">
+      <h2 class="visually-hidden" id="work-heading">Projects</h2>
+      <div class="filter" role="group" aria-labelledby="filter-label" data-filter-group hidden>
+        <span class="filter__label" id="filter-label">Filter by technology</span>
+        <div class="filter__options">
+          <button class="filter__btn" type="button" data-filter="all" aria-pressed="true"><span class="name">All</span><span class="count" aria-hidden="true"></span></button>
+          <button class="filter__btn" type="button" data-filter="mysql" aria-pressed="false"><span class="name">MySQL</span><span class="count" aria-hidden="true"></span></button>
+          <button class="filter__btn" type="button" data-filter="relational" aria-pressed="false"><span class="name">Foreign keys</span><span class="count" aria-hidden="true"></span></button>
+          <button class="filter__btn" type="button" data-filter="search" aria-pressed="false"><span class="name">Search &amp; filter</span><span class="count" aria-hidden="true"></span></button>
+          <button class="filter__btn" type="button" data-filter="static" aria-pressed="false"><span class="name">Static HTML &amp; CSS</span><span class="count" aria-hidden="true"></span></button>
+        </div>
+        <p class="filter__status" data-filter-status role="status" aria-live="polite"></p>
+      </div>
+
+      <ul class="work" role="list">
+        <li class="work__item work__item--feature" data-tags="mysql relational">
+          <a class="work__media" href="projects/nightshift.html" tabindex="-1" aria-hidden="true">
+            <div class="frame"><div class="frame__media"><img src="assets/img/projects/nightshift/home-960.webp" srcset="assets/img/projects/nightshift/home-960.webp 960w, assets/img/projects/nightshift/home-1600.webp 1600w" sizes="(min-width: 960px) 62vw, 92vw" width="1600" height="1000" alt="NIGHTSHIFT home page: dark interface with the headline “Every run leaves a record” beside a photograph of a blue Nissan Skyline at night" fetchpriority="high"></div></div>
+          </a>
+          <article class="work__body work__card">
+            <div class="work__index eyebrow"><span class="num">01 · Featured</span><span>November 2026</span></div>
+            <h3 class="work__title"><a href="projects/nightshift.html">NIGHTSHIFT<span class="work__subtitle">Underground Racing League</span></a></h3>
+            <p class="work__result">A three-table MySQL league manager with full CRUD, cascading deletes and business rules enforced by both the database and the application.</p>
+            <p class="work__highlight"><span class="work__highlight-label">Highlight</span><span class="work__highlight-figure">69/69</span><span class="work__highlight-text">invalid-data attempts refused by MySQL in documented live testing</span></p>
+            <ul class="tags" role="list" aria-label="Technologies"><li>Python</li><li>Flask</li><li>MySQL</li><li>Jinja</li><li>Bootstrap 5</li><li>JavaScript</li></ul>
+            <div class="actions work__actions">
+              <a class="btn btn--sm btn--primary" href="projects/nightshift.html">Read case study<span class="visually-hidden">: NIGHTSHIFT</span> <span class="arrow" aria-hidden="true">→</span></a>
+              <a class="btn btn--sm" href="https://iscs2.gcsu.edu:7132/">View Live Demo<span class="visually-hidden">: NIGHTSHIFT</span> <span class="arrow" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </li>
+        <li class="work__item" data-tags="mysql search">
+          <a class="work__media" href="projects/aurelia.html" tabindex="-1" aria-hidden="true">
+            <div class="frame"><div class="frame__media"><img src="assets/img/projects/aurelia/rooms-960.webp" srcset="assets/img/projects/aurelia/rooms-960.webp 960w, assets/img/projects/aurelia/rooms-1600.webp 1600w" sizes="(min-width: 760px) 46vw, 92vw" width="1600" height="1000" alt="AURELIA Room Management page: ivory interface with search and filter controls above a table of rooms showing rates and status badges" loading="lazy" decoding="async"></div></div>
+          </a>
+          <article class="work__body work__card">
+            <div class="work__index eyebrow"><span class="num">02</span><span>November 2026</span></div>
+            <h3 class="work__title"><a href="projects/aurelia.html">AURELIA<span class="work__subtitle">Luxury Hotel Management</span></a></h3>
+            <p class="work__result">A room-inventory dashboard for a fictional hotel, with live status counts, combined search and filters, and validation in the browser, Flask and MySQL.</p>
+            <p class="work__highlight"><span class="work__highlight-label">Highlight</span><span class="work__highlight-figure">17</span><span class="work__highlight-text">sample rooms managed through the live room inventory</span></p>
+            <ul class="tags" role="list" aria-label="Technologies"><li>Python</li><li>Flask</li><li>MySQL</li><li>Jinja</li><li>Bootstrap 5</li><li>JavaScript</li></ul>
+            <div class="actions work__actions">
+              <a class="btn btn--sm btn--primary" href="projects/aurelia.html">Read case study<span class="visually-hidden">: AURELIA</span> <span class="arrow" aria-hidden="true">→</span></a>
+              <a class="btn btn--sm" href="https://iscs2.gcsu.edu:7138/">View Live Demo<span class="visually-hidden">: AURELIA</span> <span class="arrow" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </li>
+        <li class="work__item" data-tags="static">
+          <a class="work__media" href="projects/aerion.html" tabindex="-1" aria-hidden="true">
+            <div class="frame"><div class="frame__media"><img src="assets/img/projects/aerion/home-960.webp" srcset="assets/img/projects/aerion/home-960.webp 960w, assets/img/projects/aerion/home-1600.webp 1600w" sizes="(min-width: 760px) 46vw, 92vw" width="1600" height="1000" alt="AERION home page: the headline “Time, returned to you” over a photograph of a Gulfstream G650 in flight at golden hour" loading="lazy" decoding="async"></div></div>
+          </a>
+          <article class="work__body work__card">
+            <div class="work__index eyebrow"><span class="num">03</span><span>November 2026</span></div>
+            <h3 class="work__title"><a href="projects/aerion.html">AERION<span class="work__subtitle">Private Aviation</span></a></h3>
+            <p class="work__result">A six-page brand website for a fictional private jet charter company, built entirely in HTML and CSS, with accessible data tables and a self-hosted video.</p>
+            <p class="work__highlight"><span class="work__highlight-label">Highlight</span><span class="work__highlight-figure">6</span><span class="work__highlight-text">core website pages built with HTML and CSS</span></p>
+            <ul class="tags" role="list" aria-label="Technologies"><li>HTML5</li><li>CSS3</li><li>HTML5 video</li><li>Google Fonts</li><li>Dokku</li></ul>
+            <div class="actions work__actions">
+              <a class="btn btn--sm btn--primary" href="projects/aerion.html">Read case study<span class="visually-hidden">: AERION</span> <span class="arrow" aria-hidden="true">→</span></a>
+              <a class="btn btn--sm" href="https://iscs2.gcsu.edu:7134/">View Live Demo<span class="visually-hidden">: AERION</span> <span class="arrow" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer">
+      <div class="footer__id">
+        <p class="footer__name">Jackson Wood</p>
+        <p class="footer__meta">B.B.A. in Management Information Systems · Georgia College &amp; State University · <span data-site="graduation">Expected May 2027</span></p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer">
+        <ul role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="footer__base">
+        <span>© <span data-year>2026</span> Jackson Wood</span>
+        <ul class="footer__social" role="list">
+          <li><a href="https://www.linkedin.com/in/jackson-wood-7aa57a309/" data-site="linkedin">LinkedIn</a></li>
+          <li><a href="https://github.com/Jdub133" data-site="github">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

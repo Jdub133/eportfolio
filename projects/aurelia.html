@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AURELIA — Luxury Hotel Management · Case study · Jackson Wood</title>
+  <meta name="description" content="Case study: AURELIA, a Flask and MySQL room-inventory dashboard for a fictional luxury hotel, with search, filters and three layers of validation.">
+  <meta name="author" content="Jackson Wood">
+  <meta name="theme-color" content="#F8F7F4">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AURELIA — Luxury Hotel Management · Case study · Jackson Wood">
+  <meta property="og:description" content="Case study: AURELIA, a Flask and MySQL room-inventory dashboard for a fictional luxury hotel, with search, filters and three layers of validation.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <link rel="preload" href="../assets/fonts/instrument-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="wordmark" href="../index.html">
+        <span class="wordmark__mark"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M22 15v23.5c0 6.4-3.3 9.5-9.5 9.5" fill="none" stroke="currentColor" stroke-width="5"/><path d="M27 15l6 33 5.5-24 5.5 24 6-33" fill="none" stroke="currentColor" stroke-width="4.5"/></svg></span>
+        <span>Jackson Wood</span>
+        <span class="wordmark__meta">MIS · Georgia College</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle__label">Menu</span><span class="nav-toggle__bars" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="../index.html"><span class="idx">01</span>Home</a></li>
+          <li><a href="../about.html"><span class="idx">02</span>About</a></li>
+          <li><a href="../projects.html" aria-current="page"><span class="idx">03</span>Projects</a></li>
+          <li><a href="../resume.html"><span class="idx">04</span>Resume</a></li>
+          <li><a href="../contact.html"><span class="idx">05</span>Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+<div class="wrap cs-back"><a class="link-arrow" href="../projects.html"><span class="arrow" aria-hidden="true">←</span> All projects</a></div>
+
+    <article aria-labelledby="cs-title">
+      <header class="cs-head">
+        <div class="wrap grid">
+          <div class="cs-head__title">
+            <p class="eyebrow"><span class="num">Case study 02</span><span>CBIS 4210 course project</span></p>
+            <h1 id="cs-title">AURELIA<span class="subtitle">Luxury Hotel Management</span></h1>
+          </div>
+          <div class="cs-head__lead">
+            <p class="lead" data-wc>An internal room-inventory dashboard for a fictional five-star hotel: every room’s type, rate, capacity and status in one searchable, validated place.</p>
+            <div class="actions cs-head__actions">
+              <a class="btn btn--primary" href="https://iscs2.gcsu.edu:7138/">View Live Demo<span class="visually-hidden">: AURELIA</span> <span class="arrow" aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div class="wrap cs-hero">
+        <figure class="frame frame--wide">
+          <div class="frame__media"><img src="../assets/img/projects/aurelia/dashboard-960.webp" srcset="../assets/img/projects/aurelia/dashboard-960.webp 960w, ../assets/img/projects/aurelia/dashboard-1600.webp 1600w" sizes="(min-width: 1440px) 1300px, 92vw" width="1600" height="1000" alt="AURELIA dashboard with an ivory and gold interface, a hotel courtyard photograph, and summary cards showing 17 rooms: 7 available, 5 occupied, 3 reserved and 2 in maintenance" fetchpriority="high"></div>
+          <figcaption><span class="fig">Fig. 01</span><span>The dashboard. Summary counts are calculated from the database each time the page loads.</span></figcaption>
+        </figure>
+      </div>
+
+      <section class="wrap" aria-labelledby="overview">
+        <h2 class="visually-hidden" id="overview">Overview</h2>
+        <dl class="overview">
+          <div><dt>Role</dt><dd>Individual course project built with AI assistance (Claude Code): requirements, database design, Flask back end and interface. The application commit credits Claude as co-author.</dd></div>
+          <div><dt>Course</dt><dd>CBIS 4210, Duplication 4<br>Georgia College &amp; State University</dd></div>
+          <div><dt>Date</dt><dd>November 2026</dd></div>
+          <div><dt>Stakeholders</dt><dd>Course instructor. Fictional users: hotel managers and front-office staff.</dd></div>
+          <div class="span-2"><dt>Technologies</dt><dd>Python 3.12, Flask, MySQL 8, Jinja, Bootstrap 5 with custom CSS, JavaScript, Dokku</dd></div>
+          <div><dt>Live application</dt><dd><a href="https://iscs2.gcsu.edu:7138/">iscs2.gcsu.edu:7138/</a><br><span class="muted">University class server; availability depends on the course server.</span></dd></div>
+          <div><dt>Repository</dt><dd>Private course repository</dd></div>
+        </dl>
+      </section>
+
+      <section class="cs-section" aria-labelledby="s-problem">
+        <div class="wrap grid">
+          <div class="cs-section__label"><p class="eyebrow"><span class="num">01</span></p><h2 id="s-problem">Problem</h2></div>
+          <div class="cs-section__body">
+            <div class="prose" data-wc>
+<p>AURELIA is a university course project for a fictional boutique hotel, not a commercial product. Its PRD describes a hotel whose room information is split across printed lists, whiteboards and spreadsheets that drift out of step with each other.</p>
+              <p>Managers need to see at a glance how many rooms are available, occupied, reserved or out of service. Front-office staff need to find a suitable room quickly, such as an available suite for four guests. AURELIA is deliberately a room-inventory tool only: it takes no reservations, payments or logins.</p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="cs-section" aria-labelledby="s-approach">
+        <div class="wrap grid">
+          <div class="cs-section__label"><p class="eyebrow"><span class="num">02</span></p><h2 id="s-approach">Approach</h2></div>
+          <div class="cs-section__body">
+            <div class="prose" data-wc>
+<p>AURELIA is a Flask application with one MySQL table, <code>rooms</code>, with eight columns. Every Room Management page lives in a single Flask blueprint, following the course starter kit’s pattern.</p>
+              <p>Data is checked three times. The browser validates each field; Flask checks it again in a dedicated <code>validate_room()</code> function; and five CHECK constraints plus a unique room number in the schema refuse a bad row even if one got past the application. Errors appear beside the field, and the form stays open with what the user typed.</p>
+              <p>Search uses parameterized <code>LIKE</code> queries, so a search term never becomes part of the SQL text. Search, room type and status filters combine, and clear in one click.</p>
+              <p>The visual identity (ivory, champagne gold and espresso, with serif headings) suits a luxury brand, and room status is always written out as well as colour-coded.</p>
+            </div>
+          </div>
+          <div class="cs-section__wide">
+<table class="compare">
+            <caption>Before and after</caption>
+            <thead><tr><th scope="col">Aspect</th><th scope="col">Before: lists and whiteboards</th><th scope="col">After: AURELIA</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Room records</th><td data-label="Before: lists and whiteboards">Printed lists, whiteboards and spreadsheets</td><td data-label="After: AURELIA">One <code>rooms</code> table everyone reads from</td></tr>
+              <tr><th scope="row">Hotel status</th><td data-label="Before: lists and whiteboards">Counted by hand</td><td data-label="After: AURELIA">Dashboard counts calculated on every page load</td></tr>
+              <tr><th scope="row">Finding a room</th><td data-label="Before: lists and whiteboards">Scanning the full list</td><td data-label="After: AURELIA">Combined search, room type and availability filters</td></tr>
+              <tr><th scope="row">Bad data</th><td data-label="Before: lists and whiteboards">Duplicate room numbers and impossible rates slip in</td><td data-label="After: AURELIA">Refused in the browser, in Flask and by MySQL</td></tr>
+            </tbody>
+          </table>
+          <div class="gallery" style="margin-top: var(--s-8)">
+            <figure class="frame frame--wide">
+          <div class="frame__media"><img src="../assets/img/projects/aurelia/rooms-960.webp" srcset="../assets/img/projects/aurelia/rooms-960.webp 960w, ../assets/img/projects/aurelia/rooms-1600.webp 1600w" sizes="92vw" width="1600" height="1000" alt="AURELIA Room Management page with search, room type and availability filters above a room table showing “Showing 17 of 17 rooms”" loading="lazy" decoding="async"></div>
+          <figcaption><span class="fig">Fig. 02</span><span>Room Management: search and filters above the inventory table, with View, Edit and Delete for each room.</span></figcaption>
+        </figure>
+          </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cs-section" aria-labelledby="s-result">
+        <div class="wrap grid">
+          <div class="cs-section__label"><p class="eyebrow"><span class="num">03</span></p><h2 id="s-result">Result</h2></div>
+          <div class="cs-section__body">
+            <div class="prose" data-wc>
+<p>The live application has a dashboard with total, available, occupied, reserved and maintenance counts, an occupancy bar, and a card per room type. Room Management lists all 17 demonstration rooms with currency-formatted rates, reports “Showing N of M rooms” while filtering, and turns the table into stacked cards on phones. Each room has a details page with a photograph for its category.</p>
+              <p>The repository does not include recorded test results, so none are claimed here.</p>
+            </div>
+          </div>
+          <div class="cs-section__wide">
+<dl class="numbers">
+            <div><dt>Demonstration rooms in the seed data</dt><dd>17</dd></div>
+            <div><dt>Room types, from Deluxe King to Penthouse Suite</dt><dd>5</dd></div>
+            <div><dt>Status values: Available, Occupied, Reserved, Maintenance</dt><dd>4</dd></div>
+            <div><dt>CHECK constraints backing up the Flask validation</dt><dd>5</dd></div>
+          </dl>
+          <p class="numbers-note">Source: <code>database/schema.sql</code>, <code>seed_data.sql</code> and the project PRD.</p>
+          <div class="gallery" style="margin-top: var(--s-8)">
+            <figure class="frame frame--beside-phone">
+          <div class="frame__media"><img src="../assets/img/projects/aurelia/room-detail-960.webp" srcset="../assets/img/projects/aurelia/room-detail-960.webp 960w, ../assets/img/projects/aurelia/room-detail-1600.webp 1600w" sizes="(min-width: 860px) 70vw, 92vw" width="1600" height="1000" alt="AURELIA details page for Room 101, a Deluxe King at $295.00 per night, marked Available, beside a photograph of a hotel bedroom" loading="lazy" decoding="async"></div>
+          <figcaption><span class="fig">Fig. 03</span><span>A room details page, with a representative photograph for the room’s category.</span></figcaption>
+        </figure>
+            <figure class="frame frame--phone">
+          <div class="frame__media"><img src="../assets/img/projects/aurelia/rooms-mobile-560.webp" width="560" height="1212" alt="AURELIA Room Management on a phone, with the filters stacked above the room list" loading="lazy" decoding="async"></div>
+          <figcaption><span class="fig">Fig. 04</span><span>Room Management at 390 px wide.</span></figcaption>
+        </figure>
+          </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cs-section" aria-labelledby="s-reflection">
+        <div class="wrap grid">
+          <div class="cs-section__label"><p class="eyebrow"><span class="num">04</span></p><h2 id="s-reflection">Reflection</h2></div>
+          <div class="cs-section__body reflection">
+            <div class="prose" data-wc>
+<p>AURELIA applies one set of rules in three places: the browser, Flask and MySQL. The project README lists the next improvements: sign-in for managers, a housekeeping view for rooms under maintenance, and sorting the room table by any column.</p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <div class="wrap">
+        <p class="credits">Screenshots captured from the live application on December 4, 2026. Hotel and room photographs in the application are from Unsplash under the Unsplash License and are representative only. AURELIA is a fictional hotel.</p>
+      </div>
+    </article>
+
+    <nav class="wrap next-project" aria-label="Next case study">
+      <a href="aerion.html"><span class="label">Next case study</span><span class="title">AERION</span><span class="arrow" aria-hidden="true">→</span></a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer">
+      <div class="footer__id">
+        <p class="footer__name">Jackson Wood</p>
+        <p class="footer__meta">B.B.A. in Management Information Systems · Georgia College &amp; State University · <span data-site="graduation">Expected May 2027</span></p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer">
+        <ul role="list">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../projects.html">Projects</a></li>
+          <li><a href="../resume.html">Resume</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="footer__base">
+        <span>© <span data-year>2026</span> Jackson Wood</span>
+        <ul class="footer__social" role="list">
+          <li><a href="https://www.linkedin.com/in/jackson-wood-7aa57a309/" data-site="linkedin">LinkedIn</a></li>
+          <li><a href="https://github.com/Jdub133" data-site="github">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
