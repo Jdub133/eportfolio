@@ -113,6 +113,9 @@ AERION black and champagne aviation imagery) provide contrast inside the neutral
 
 ## 8. Definition of done
 
+Status 2026-12-04: met for everything Claude Code can verify. Published at https://jdub133.github.io/eportfolio/. Jackson's remaining personal tasks are in `LAUNCH-CHECKLIST.md` §B.
+
+
 - Acceptance criteria 1–6 and 8 verified and recorded in `QA-CHECKLIST.md`.
 - Jackson has supplied and approved: headline, biography, reflections,
   headshot, resume PDF, email, LinkedIn URL, graduation term.

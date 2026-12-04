@@ -332,6 +332,58 @@ checklists and this log, and run the tests. No commit, push or deploy.
 
 ---
 
+## Session 8 — 2026-12-04: final release and publication
+
+### Prompt
+
+Jackson authorized the final release: finalize all content with verified
+information (headline "Management Information Systems Student | Aspiring
+Pilot", GPA 3.2, Sam's Club title "Part-Time Associate", HOPE Scholarship,
+Tableau Essential Training, resume skills); remove every draft label; use
+conservative authorship wording that acknowledges AI assistance; add the
+portfolio URL to the resume if it can be done reliably; run all tests;
+commit, push and publish on GitHub Pages; verify the live site; and create
+`SUBMISSION.md`. The original repositories stay private and untouched; no
+Dokku/ISCS2 deployment.
+
+### Content finalized
+
+- Headline set to the exact wording. Biography rewritten (241 words) from the brief, resume and repositories only: GPA, HOPE Scholarship, certification, resume skills, Part-Time Associate duties, AI assistance (Claude Code), aspiring pilot / aviation. Interpretive lines removed.
+- About: Education now lists the degree (with GPA), HOPE Scholarship and Tableau Essential Training (2025). Sam's Club is shown as Part-Time Associate with the four duties. Skills are regrouped to include all resume skills (PostgreSQL, database design, JavaScript, requirements gathering, SDLC, technical writing, data analysis). Interest descriptions are factual.
+- Roles: "sole developer" replaced with "Individual course project built with AI assistance (Claude Code)", plus verified commit facts: NIGHTSHIFT 13 of 27 commits credit Claude as co-author; AURELIA 1 of 2; AERION 3 of 4.
+- Reflections: replaced with documented facts (PRD trade-off and untested areas; README next steps; AERION grading-feedback revision and known mobile caption issue).
+- All `pending-tag` usages removed. Live scan: none on any page.
+
+### Privacy and security review (before the first push)
+
+- Pattern scans found no secrets or credentials, no local paths, no phone numbers or addresses, and no private project source code. The PDF and image metadata were already reviewed (sessions 6–7).
+- Found: git would have recorded Jackson's **student email** in public commits. Fixed by committing with his GitHub noreply address (`…+Jdub133@users.noreply.github.com`) via per-command `-c` flags; global git config unchanged.
+- The `eportfolio` repository was already public and empty; no visibility change was needed. Added `.nojekyll`.
+
+### Publication
+
+- `4b6bc68` Build Jackson Wood professional ePortfolio → pushed to `main`.
+- GitHub Pages enabled via `gh api` (branch `main`, path `/`, HTTPS enforced). Built in 21 s. URL: **https://jdub133.github.io/eportfolio/**.
+
+### Resume: portfolio URL added
+
+- Method: a **PDF incremental update**. The original 64,049 bytes are unchanged. Appended: a replacement page object (adds one content stream and one link), a 193-byte content stream drawing "| jdub133.github.io/eportfolio" with the resume's own embedded Lato-Regular subset (all glyphs present; position computed from the font's width table, which reproduces the existing layout exactly, e.g. GitHub = 32.100 pt), a link annotation, and a new xref/trailer chaining to the previous one. The file had already been incrementally updated once (C2PA attachment), so this is the format's standard mechanism.
+- Validation: xref offsets checked; strict parse with pdf-lib; metadata unchanged (title, author, producer, creation date); 4 links. Chromium render diff against the original: **1,032 changed pixels, all within the contact-line strip**; nothing else moved.
+- Side effect, stated honestly: the C2PA Content Credentials record is kept, but because the document changed after it was signed, a C2PA validator will report it as modified. This is expected for any edit.
+- `8c7dc2a` Add portfolio URL to resume contact line → pushed; Pages rebuilt in about 15 s.
+
+### Published-site verification
+
+- Full automated suite **54/54** and resume suite **19/19** against the public URL. All pages and assets return HTTP 200 without authentication, and HTTP redirects to HTTPS. No visible placeholders. All three live demos return 200.
+- Lighthouse (published): 100 in every category on all pages and form factors, except Resume desktop Performance 95 (PDF-viewer subframe; main-frame CLS 0.000).
+- Original repositories re-checked: private, no local changes, no PRs, AURELIA branch heads unchanged.
+
+### Not done (cannot be done by Claude Code)
+
+- LinkedIn headline/Featured update, GitHub profile URL, real-device check, the pitch video, peer/instructor review, and submission. These are listed in `LAUNCH-CHECKLIST.md` §B and `SUBMISSION.md`.
+
+---
+
 ## Template for later sessions
 
 ```

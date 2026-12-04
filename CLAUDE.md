@@ -86,3 +86,8 @@ JavaScript. No build step, no framework, no backend.
 ## Git
 
 - Do not push, publish or deploy without Jackson's explicit approval.
+- The site is live on GitHub Pages (`main`, root). Every push to `main` goes
+  public within about 20 seconds; test locally first.
+- Commit with the GitHub noreply address
+  (`git -c user.email=320661600+Jdub133@users.noreply.github.com commit …`)
+  so the student email is not published.

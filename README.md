@@ -6,10 +6,8 @@ assignment for the **ISCS Professional Development** course and is also built
 to be shared with recruiters and professional contacts. (The three projects it
 showcases were built in a different course, CBIS 4210.)
 
-> **Status: local preview.** Personal assets (headshot, resume, email,
-> LinkedIn, graduation term) and Jackson's approval of drafted text are still
-> pending. See [`CONTENT-CHECKLIST.md`](CONTENT-CHECKLIST.md). Nothing has been
-> published.
+> **Live:** https://jdub133.github.io/eportfolio/ (GitHub Pages, published
+> 2026-12-04). Submission details: [`SUBMISSION.md`](SUBMISSION.md).
 
 ## Pages
 
@@ -112,30 +110,29 @@ The headshot lives in `assets/img/portrait/` as three 4:5 WebP files
 `srcset`. To change the photo, export a new 4:5 image to the same three
 filenames. No HTML changes are needed. See `assets/img/portrait/README.md`.
 
-### Removing "pending" markers
-
-Approved draft text is marked with `<span class="pending-tag">…</span>`. After
-Jackson approves (or rewrites) the text, delete the tag. `grep -rn pending-tag
-*.html projects/` lists every remaining one.
-
 ## Editing shared markup
 
 The header and footer are repeated on all eight pages. If you change one,
 change all eight in the same commit.
 
-## Deploying to GitHub Pages (only after approval)
+## Deployment (GitHub Pages)
 
-1. Commit and push `main` to `github.com/Jdub133/eportfolio`.
-2. Repository **Settings → Pages → Build and deployment**: Source *Deploy from
-   a branch*, Branch `main`, folder `/ (root)`.
-3. Wait for the deployment to finish, then open
-   `https://jdub133.github.io/eportfolio/` and work through
-   [`LAUNCH-CHECKLIST.md`](LAUNCH-CHECKLIST.md).
+The site is published from the `main` branch, root folder, at
+https://jdub133.github.io/eportfolio/. A `.nojekyll` file makes Pages serve
+the files exactly as they are. Every push to `main` redeploys automatically
+in about 20 seconds. To check a deploy:
+
+```bash
+gh api repos/Jdub133/eportfolio/pages/builds/latest -q '.status'
+```
+
+After any change, re-run the checks in `QA-CHECKLIST.md` against the
+public URL.
 
 ## Credits
 
 - Typeface: Instrument Sans, © The Instrument Sans Project Authors, SIL Open
   Font License 1.1 (`assets/fonts/OFL.txt`).
-- Project screenshots were captured by the author from his own live
-  applications. Third-party photographs visible in them are credited on each
+- Project screenshots were captured from Jackson's own live applications
+  (AERION from its unmodified source, verified identical to the live site). Third-party photographs visible in them are credited on each
   case study page.

@@ -1,61 +1,54 @@
 # Launch Checklist
 
-Final assignment and publishing requirements. Work through it **after**
-`CONTENT-CHECKLIST.md` is complete. Nothing is published until Jackson approves.
+**Public URL:** https://jdub133.github.io/eportfolio/ (published 2026-12-04)
+**Repository:** https://github.com/Jdub133/eportfolio (public)
 
-Legend: [x] done and verified · [ ] not done yet
+Legend: [x] done and verified (how) · [ ] **Jackson must do this personally**
 
-## Before publishing
+## A. Verified complete
 
-- [x] All five primary pages exist: Home, About, Projects, Resume, Contact (local, 2026-12-04)
-- [x] Three case study pages exist; NIGHTSHIFT is 434 words with five real screenshots; every project has 4–6 captioned screenshots
-- [x] Navigation and footer consistent on all eight pages (automated check)
-- [x] No horizontal overflow, broken images or console errors at 320–1920 px (local)
-- [x] Build log written (`BUILD-LOG.md`)
-- [x] Headshot added on Home and About (2026-12-04)
-- [x] Resume PDF added and checked: no phone number, no home address; `resumeReady: true`; downloads byte-identical; embed verified (2026-12-04)
-- [ ] Sam's Club job title made identical on the resume and the site
-- [x] Email, LinkedIn URL, graduation term (May 2027) and degree (B.B.A.) set in `site.js` and the HTML (2026-12-04)
-- [ ] LinkedIn link clicked once by Jackson (LinkedIn blocks automated checks)
-- [ ] Headline, biography and the three reflections approved; all `pending-tag` markers removed
-- [x] Project 03 decided: AERION replaces ATLAS Expeditions (2026-12-04)
-- [x] AERION restarted by Jackson; live link added (2026-12-04)
-- [ ] No remaining placeholders: `grep -rn "pending\|Placeholder" *.html projects/` shows nothing visible on a page
-- [ ] No sensitive personal information anywhere in the repository (phone, address, date of birth, student ID, credentials)
-- [x] Live demo links verified: 7132, 7138, 7134 all HTTP 200 (2026-12-04)
-- [ ] Live demo links rechecked again on submission day
-- [ ] Jackson approves publication
+### Content
+- [x] Five primary pages: Home, About, Projects, Resume, Contact (live, HTTP 200)
+- [x] Three academic projects with dedicated case studies: NIGHTSHIFT, AURELIA, AERION
+- [x] Featured case study (NIGHTSHIFT) of 436 words, within 300–500 (script count)
+- [x] At least three authentic visuals per project: NIGHTSHIFT 5, AURELIA 4, AERION 6
+- [x] About biography of 241 words, within 200–300 (script count)
+- [x] Professional headshot on Home and About
+- [x] Headline "Management Information Systems Student | Aspiring Pilot" matches the resume
+- [x] Personal details consistent on every page (automated check, JS on and off)
+- [x] No pending labels, drafts or placeholders on any published page (live text scan)
+- [x] No fabricated statistics: every number traces to a repository source (`BUILD-LOG.md`)
 
-## Publishing (GitHub Pages)
+### Resume
+- [x] PDF embedded on the Resume page and rendered in Chrome's PDF viewer
+- [x] Every download button works on desktop and mobile; downloads are byte-identical to the published file (live, 19/19)
+- [x] Mobile Open/Download fallback works
+- [x] No phone number or home address; contact details match the site
+- [x] Portfolio URL added to the resume's contact line (incremental PDF update; layout, links and metadata preserved)
 
-- [ ] Commit and push `main` to `github.com/Jdub133/eportfolio` (public repository)
-- [ ] Settings → Pages → Deploy from branch `main`, folder `/ (root)`
-- [ ] **Public URL** recorded here: `https://jdub133.github.io/eportfolio/` (confirm after deployment)
-- [ ] URL opens without signing in (test in a private/incognito window)
+### Links and functionality (on the live URL)
+- [x] All internal links and assets resolve; relative paths work from the `/eportfolio/` subdirectory
+- [x] Live demos: NIGHTSHIFT `:7132`, AURELIA `:7138` and AERION `:7134` all HTTP 200
+- [x] Email (`mailto:`) and GitHub links work; all 32 external links open safely in a new tab
+- [x] Mobile navigation, project filters, keyboard access, skip link, reduced motion
+- [x] No horizontal overflow at 320–1920 px; all images load; no console errors
+- [x] Publicly accessible without authentication (no cookies, HTTP 200; HTTP → HTTPS redirect)
+- [x] Lighthouse ≥ 95 in every category on all 8 pages, mobile and desktop
 
-## After publishing: verify on the live URL
+### Publishing and privacy
+- [x] Pre-publish scan: no secrets, credentials, private source code, phone numbers or addresses
+- [x] Commits use the GitHub noreply address (student email not exposed)
+- [x] Original coursework repositories still private and untouched
+- [x] Build log completed (`BUILD-LOG.md`, sessions 1–8)
+- [x] `SUBMISSION.md` prepared
 
-- [ ] Desktop test (Chrome or Edge, and Safari if available): every page, every link
-- [ ] Mobile test on a real phone: menu opens and closes, all pages readable, no sideways scrolling
-- [ ] All five primary pages load
-- [ ] Navigation works from every page, including the case studies (`../` paths)
-- [ ] **Resume download works** on desktop and phone, and the embed shows on desktop
-- [ ] Project links verified on the public site: three View Live Demo buttons open in a new tab; no private repository links
-- [ ] Email link opens a new message to the correct address
-- [ ] LinkedIn and GitHub links open the correct profiles
-- [ ] Lighthouse re-run on the public URL; scores recorded in `QA-CHECKLIST.md`
+## B. Jackson must complete personally
 
-## Consistency across profiles
-
-- [ ] **LinkedIn headline** matches the site headline
-- [ ] **Portfolio URL added to the resume**, and the updated PDF re-uploaded to the site
-- [ ] **Portfolio URL added to LinkedIn → Featured**
-- [ ] **Portfolio URL added to GitHub profile** (Settings → Public profile → URL, or profile README)
-- [ ] Graduation term, job titles and dates match across site, resume and LinkedIn
-
-## Assignment deliverables
-
-- [ ] Public URL submitted
-- [x] Build log documented (`BUILD-LOG.md`); review it and add your own notes before submitting
-- [ ] This launch checklist completed
-- [ ] **Virtual pitch video recorded and ready for submission** (separate deliverable; no video page on the site)
+- [ ] Open the live site on **your own phone** and computer once, including clicking the LinkedIn link (LinkedIn blocks automated checks).
+- [ ] **LinkedIn headline**: set it to "Management Information Systems Student | Aspiring Pilot" if it differs.
+- [ ] **LinkedIn → Featured**: add https://jdub133.github.io/eportfolio/
+- [ ] **GitHub profile**: add the URL under Settings → Public profile → URL (and/or a profile README).
+- [ ] Recheck the three **live demos on submission day** (class-server apps can be stopped).
+- [ ] **Record the virtual pitch video** (separate deliverable; there is no video page on the site).
+- [ ] Peer or instructor review, if the assignment requires it.
+- [ ] **Submit** the public URL and the required documents (see `SUBMISSION.md`).

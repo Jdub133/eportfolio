@@ -1,7 +1,7 @@
 # QA Checklist
 
 Measurable acceptance criteria and the **actual** results of the tests run on
-**2026-12-04** (session 7: re-run in full after adding the resume PDF; earlier results superseded) against the local preview (`python3 -m http.server`,
+**2026-12-04** (session 8: final release. Re-run in full on the local server **and on the published URL** https://jdub133.github.io/eportfolio/; earlier results superseded) against the local preview (`python3 -m http.server`,
 `http://127.0.0.1:8000/`). Tooling: Playwright 1.65 (Chromium 1255,
 headless) and Lighthouse, run from outside the repository.
 
@@ -159,12 +159,36 @@ Preserved and re-verified: all 5 pending tags, every pending email, LinkedIn, po
 
 On a 390 × 844 phone, the home portrait, name, headline and first button are above the fold. The Contact button sits just below it (bottom at 873 px).
 
-## 9. Not tested
+## 9. Published-site verification (session 8, https://jdub133.github.io/eportfolio/)
+
+| Check | Result |
+|---|---|
+| Full automated suite against the public URL | **54/54 pass** (same checks as §1–3, plus live demos, external-link security and personal-detail consistency) |
+| Resume suite against the public URL (full Chromium) | **19/19 pass**: served as `application/pdf` (64,946 bytes); all 7 visible download actions saved byte-identical files; embed renders on desktop; Open/Download fallback on phones |
+| Unauthenticated access | All 8 pages and the CSS, JS, font, portrait, screenshot and favicon return HTTP 200 with no cookies; `http://` returns 301 → `https://` |
+| Visible placeholder or draft text | None found on any of the 8 published pages (text scan for pending, draft, coming soon, TODO, placeholder) |
+| Live demos | `:7132`, `:7138` and `:7134` all HTTP 200 |
+| LinkedIn | Not machine-verifiable (HTTP 999 to bots); Jackson to click once |
+
+Lighthouse on the **published** URL:
+
+| Page | Mobile (P / A / BP / SEO) | Desktop (P / A / BP / SEO) |
+|---|---|---|
+| index.html | 100 / 100 / 100 / 100 | 100 / 100 / 100 / 100 |
+| about.html | 100 / 100 / 100 / 100 | 100 / 100 / 100 / 100 |
+| projects.html | 100 / 100 / 100 / 100 | 100 / 100 / 100 / 100 |
+| resume.html | 100 / 100 / 100 / 100 | **95** / 100 / 100 / 100 |
+| contact.html | 100 / 100 / 100 / 100 | 100 / 100 / 100 / 100 |
+| projects/nightshift.html | 100 / 100 / 100 / 100 | 100 / 100 / 100 / 100 |
+| projects/aurelia.html | 100 / 100 / 100 / 100 | 100 / 100 / 100 / 100 |
+| projects/aerion.html | 100 / 100 / 100 / 100 | 100 / 100 / 100 / 100 |
+
+Resume desktop: CLS 0.141 measured inside Chrome's PDF viewer subframe; main-frame CLS 0.000.
+
+## 10. Not tested
 
 - Safari, Firefox and real phones (Chromium only, emulated viewports).
 - Screen readers (NVDA, VoiceOver). Semantics were checked structurally only.
 - Colour contrast by a dedicated tool beyond Lighthouse's audit. The palette
   pairs used for text (ink, muted and accent on `#F8F7F4` / `#FFFFFF`) are all
   above 4.5:1 by calculation.
-- The real headshot, resume PDF and contact details (not yet supplied).
-- The public GitHub Pages deployment (not yet approved).
